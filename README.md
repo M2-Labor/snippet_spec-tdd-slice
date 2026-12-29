@@ -1,6 +1,7 @@
 # spec-tdd-slice
 
 [![CI](https://github.com/M2-Labor/snippet_spec-tdd-slice/actions/workflows/ci.yml/badge.svg)](https://github.com/M2-Labor/snippet_spec-tdd-slice/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white) ![Tests](https://img.shields.io/badge/tests-6%20passed-brightgreen)
 
 Fatia vertical com **spec → plano → tasks → TDD (red → green)**: uma feature
 pequena (prazo em dias úteis) desenvolvida com testes primeiro e decisões
